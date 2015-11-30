@@ -32,3 +32,12 @@ That will compile successfully and you will have a useless application based off
 
 ## API?
 Of course, that's the main purpose of this wiki!
+
+### Main classes
+
+__ApplicationServer.h__
+`class daf::ApplicationServer`
+This class is a wrapper around daf::HttpServer. This makes it easy to create a web app like a puzzle.
+
+`class daf::Hostname`
+This class is what `daf::ApplicationServer` stores. In HTTP 1.1+ requests, there is a `Host` field. This allows the server to figure out what domain the client is requesting. `daf::Hostname` allows you to select which `Host`names to execute on.
